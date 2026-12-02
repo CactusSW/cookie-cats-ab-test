@@ -1,9 +1,5 @@
 # Cookie Cats: Experiment Analysis Plan
 
-План анализа составлен до изучения результатов эксперимента.
-
-Источник данных: [Mobile Games A/B Testing — Cookie Cats](https://www.kaggle.com/datasets/mursideyarkin/mobile-games-ab-testing-cookie-cats).
-
 ## A. Бизнес-задача
 
 Предполагаемая продуктовая проблема — пользователи слишком рано прекращают играть. В рамках A/B-теста проверяем, как перенос первого игрового ограничения (gate) с 30-го на 40-й уровень влияет на удержание и игровую активность.
